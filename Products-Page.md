@@ -2,7 +2,7 @@
 
 Shows all products that were purchased by the user (all time)
 
-Implemented using Chakra UI, data fetched from PostGraphile GraphQL API using fetch & server components.
+> Implemented using Chakra UI, data fetched from PostGraphile GraphQL API using fetch & server components.
 
 [[images/Products/Main.png]]
  
