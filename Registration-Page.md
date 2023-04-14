@@ -1,6 +1,6 @@
 ## Registration page
 
-Implemented using Chakra UI Input, Select Components, Formik, Yup & AWS Cognito (amazon-cognito-identity-js)
+> Implemented using Chakra UI Input, Select Components, Formik, Yup & AWS Cognito (amazon-cognito-identity-js)
 
 Requires 6 fields from the user:
 - username
